@@ -1,0 +1,39 @@
+docs: reorganize documentation and improve security
+
+Major documentation reorganization and security improvements:
+
+Documentation:
+- Move all markdown files to _docs/ folder for better organization
+- Consolidate duplicate deployment documentation into single DEPLOYMENT.md
+- Consolidate troubleshooting guides into TROUBLESHOOTING.md
+- Consolidate project planning documents into PROJECT_PLANNING.md
+- Merge QUICKSTART.md into SETUP.md with quick start section
+- Remove 20+ duplicate/outdated documentation files
+- Update README.md to reference _docs folder structure
+- Create comprehensive SECURITY_AUDIT.md report
+
+Security:
+- Remove hardcoded API Gateway URL from frontend source code
+- Update frontend/public/config.js to use placeholder URL
+- Fix hardcoded URLs in frontend/src/lib/api.ts
+- Fix hardcoded URLs in frontend/src/routes/login/+page.svelte
+- Update documentation examples to use placeholder URLs
+- All sensitive information now uses environment variables or placeholders
+
+Configuration:
+- Improve .gitignore with better coverage:
+  - Add har/ directory (HTTP archives may contain sensitive data)
+  - Add .vite/ cache directory
+  - Add coverage/ directories
+  - Add exception for backend/dist/ (required for SAM deployment)
+  - Add exception for infrastructure/samconfig.toml (project config)
+  - Add additional log patterns and temporary file patterns
+
+Files changed:
+- Documentation: 30+ files reorganized and consolidated
+- Source code: 3 files updated (removed hardcoded URLs)
+- Configuration: .gitignore improved, config.js updated
+
+All changes maintain backward compatibility and improve project
+maintainability and security posture.
+

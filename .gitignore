@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+# Note: backend/dist/ is tracked (required for SAM deployment)
+dist/
+!backend/dist/
+build/
+.svelte-kit/
+.output/
+.vite/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# AWS SAM
+.aws-sam/
+# Note: infrastructure/samconfig.toml is tracked (project configuration)
+samconfig.toml
+!infrastructure/samconfig.toml
+
+# HTTP Archive files (may contain sensitive data)
+har/
+
+# Testing & Coverage
+coverage/
+.nyc_output/
+*.lcov
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+

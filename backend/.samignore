@@ -1,0 +1,10 @@
+src/
+tsconfig.json
+*.ts
+!*.d.ts
+.env
+.env.*
+!.env.example
+*.log
+build.js
+
