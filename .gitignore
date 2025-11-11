@@ -59,3 +59,4 @@ lerna-debug.log*
 *.temp
 .cache/
 
+_docs/PRE_COMMIT_SECURITY_CHECK.md
